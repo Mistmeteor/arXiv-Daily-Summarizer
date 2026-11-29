@@ -4372,9 +4372,10 @@
     "primary_category": "stat.ML",
     "push_dates": [
       "2026-10-28",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-11-29"
     ],
-    "title": "Model Selection for Off-Policy Evaluation via Pairwise Bellman Validation"
+    "title": "Model Selection for Off-Policy Evaluation via Bellman Tournaments"
   },
   "2610.35853": {
     "categories": [
@@ -4490,7 +4491,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-10-29",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-11-29"
     ],
     "title": "Personal preference or system role? Battery swapping among UK electric vehicle users"
   },
@@ -4502,7 +4504,8 @@
     "primary_category": "q-fin.ST",
     "push_dates": [
       "2026-10-29",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-11-29"
     ],
     "title": "Contemporaneous Transmission Networks and Systemic Risk in European Banking"
   },
@@ -5213,7 +5216,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-11-12"
+      "2026-11-12",
+      "2026-11-29"
     ],
     "title": "Identification, estimation, and robust inference of structural autoregressions for multidimensional data"
   },
@@ -5475,7 +5479,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-11-17"
+      "2026-11-17",
+      "2026-11-29"
     ],
     "title": "High-Dimensional Approximate Factor Models with Score-Driven Dynamics: Estimation and Inference"
   },
@@ -5487,7 +5492,8 @@
     ],
     "primary_category": "econ.TH",
     "push_dates": [
-      "2026-11-17"
+      "2026-11-17",
+      "2026-11-29"
     ],
     "title": "Knowing Less After a Diagnostic Test: Dilation in Clinical Decision-Making"
   },
@@ -5498,7 +5504,8 @@
     ],
     "primary_category": "eess.SP",
     "push_dates": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-11-29"
     ],
     "title": "Do Hierarchical Networks Actually Learn? Insights from Word-of-Mouth Estimation"
   },
@@ -5509,7 +5516,8 @@
     ],
     "primary_category": "stat.AP",
     "push_dates": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-11-29"
     ],
     "title": "Who Is the Regression About? Auditing AI-Labeled Treatments When Effects Differ"
   },
@@ -5519,7 +5527,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-11-19"
+      "2026-11-19",
+      "2026-11-29"
     ],
     "title": "Shrink Responsibly: Empirical Bayes in Economics"
   },
@@ -5739,7 +5748,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-11-20"
+      "2026-11-20",
+      "2026-11-29"
     ],
     "title": "Network-Adaptive Instrumental Variables"
   },
