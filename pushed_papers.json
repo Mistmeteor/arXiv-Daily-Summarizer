@@ -4456,7 +4456,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-10-29",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-11-30"
     ],
     "title": "Time-Varying Quantile VAR Models: Estimation and Inference"
   },
@@ -4467,7 +4468,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-10-29",
-      "2026-11-05"
+      "2026-11-05",
+      "2026-11-30"
     ],
     "title": "A Semiparametric Real-Time GARCH Model with Nonstationary Variance"
   },
@@ -4540,7 +4542,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-10-31",
-      "2026-11-07"
+      "2026-11-07",
+      "2026-11-30"
     ],
     "title": "Quantile Methods in Large Panels with Fixed Effects"
   },
@@ -4609,7 +4612,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-10-31",
-      "2026-11-07"
+      "2026-11-07",
+      "2026-11-30"
     ],
     "title": "Optimal Policy With Noisy Sufficient Statistics"
   },
@@ -6042,5 +6046,67 @@
       "2026-11-27"
     ],
     "title": "Reading the Room with AI: FOMC Deliberation and Growth-at-Risk"
+  },
+  "2611.35143": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "The congestion cost of electricity trade: Empirical evidence from German redispatch"
+  },
+  "2611.35144": {
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "Two-Way Fixed-Effects Panel Quantile Regression"
+  },
+  "2611.35238": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging"
+  },
+  "2611.35281": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "Targeted Feasible Generalized Least Squares"
+  },
+  "2611.35350": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "Identifying the Discount Factor in Dynamic Discrete Choice with Backward Autoregressions"
+  },
+  "2611.35433": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-11-30"
+    ],
+    "title": "Counterfactual Revenues in Ascending Auctions: Estimation and Inference"
   }
 }
