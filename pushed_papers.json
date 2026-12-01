@@ -359,7 +359,8 @@
     "primary_category": "econ.EM",
     "push_dates": [
       "2026-08-26",
-      "2026-09-20"
+      "2026-09-20",
+      "2026-12-01"
     ],
     "title": "Uniformly Valid Inference Under Interactive and High-Dimensional Constraints"
   },
@@ -5857,9 +5858,10 @@
       "math.PR",
       "math.ST"
     ],
-    "primary_category": "math.ST",
+    "primary_category": "math.PR",
     "push_dates": [
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "title": "Exact almost sure scale for non-negative stochastic recursions"
   },
@@ -5902,9 +5904,10 @@
       "stat.CO",
       "econ.EM"
     ],
-    "primary_category": "econ.EM",
+    "primary_category": "stat.CO",
     "push_dates": [
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "title": "Computational Strategies for Mixed Logit Estimation Automatic Differentiation, GPU Computing, and Floating-Point Precision"
   },
@@ -5913,9 +5916,10 @@
       "math.PR",
       "math.ST"
     ],
-    "primary_category": "math.ST",
+    "primary_category": "math.PR",
     "push_dates": [
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "title": "Cumulants, Partitions, and Generalizations of Pólya's Characterization of the Normal Distribution"
   },
@@ -6108,5 +6112,70 @@
       "2026-11-30"
     ],
     "title": "Counterfactual Revenues in Ascending Auctions: Estimation and Inference"
+  },
+  "2611.39895": {
+    "categories": [
+      "math.OC",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "Optimization of Material Selection for Modular Buildings"
+  },
+  "2611.40624": {
+    "categories": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "An asymmetric gap: entropy, Kullback-Leibler divergence and the gender wage distribution in India's casual labor market"
+  },
+  "2611.41495": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "sysbreak: An R Package for Structural Breaks in a System of Equations"
+  },
+  "2611.41652": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "Variational autoencoders for anomaly detection in choice modelling datasets"
+  },
+  "2611.41833": {
+    "categories": [
+      "q-fin.ST",
+      "econ.EM",
+      "physics.soc-ph",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "Two Faces of Financial Chaos"
+  },
+  "2611.41857": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-01"
+    ],
+    "title": "Distribution-Aligned M-Estimation"
   }
 }
