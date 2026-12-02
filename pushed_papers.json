@@ -5836,7 +5836,7 @@
       "math.PR",
       "math.ST"
     ],
-    "primary_category": "econ.EM",
+    "primary_category": "stat.ME",
     "push_dates": [
       "2026-11-25"
     ],
@@ -5941,7 +5941,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-02"
     ],
     "title": "Adaptive experiments with observational data: Efficient experimental design and asymptotic time-uniform inference for long-term treatment effects"
   },
@@ -6113,6 +6114,40 @@
     ],
     "title": "Counterfactual Revenues in Ascending Auctions: Estimation and Inference"
   },
+  "2611.35570": {
+    "categories": [
+      "stat.ME",
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes"
+  },
+  "2611.38608": {
+    "categories": [
+      "econ.EM",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs"
+  },
+  "2611.39336": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Design-Based Inference with AI Predictions"
+  },
   "2611.39895": {
     "categories": [
       "math.OC",
@@ -6177,5 +6212,73 @@
       "2026-12-01"
     ],
     "title": "Distribution-Aligned M-Estimation"
+  },
+  "2612.00350": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Root-$n$ Asymptotically Normal Estimation of Unconditional Quantile Partial Effects"
+  },
+  "2612.00728": {
+    "categories": [
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Fundamental Limits and Surprises in Statistical Inference for Mean"
+  },
+  "2612.00749": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Probabilistic forecasting with exogenous predictors and tempered fractional dynamics"
+  },
+  "2612.01354": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Degenerate Stochastic Linear--Quadratic Control and Backward Stochastic Riccati Equations with Compensating Measures"
+  },
+  "2612.01415": {
+    "categories": [
+      "stat.ML",
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Efficient learning using U-statistics with a valid instrumental variable"
+  },
+  "2612.02095": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-02"
+    ],
+    "title": "Robust treatment estimation with high-dimensional controls"
   }
 }
