@@ -6114,6 +6114,18 @@
     ],
     "title": "Counterfactual Revenues in Ascending Auctions: Estimation and Inference"
   },
+  "2611.35560": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-03"
+    ],
+    "title": "Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry"
+  },
   "2611.35570": {
     "categories": [
       "stat.ME",
@@ -6125,6 +6137,26 @@
       "2026-12-02"
     ],
     "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes"
+  },
+  "2611.35681": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-03"
+    ],
+    "title": "Simulation of Social Acceptance and Information Cascades in Aquifer Thermal Energy Storage (ATES) Adoption: A Multiplex Agent-Based Modeling Approach"
+  },
+  "2611.35915": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-03"
+    ],
+    "title": "Do Firm Effects Add Up?"
   },
   "2611.38608": {
     "categories": [
