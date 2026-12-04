@@ -6015,7 +6015,7 @@
       "stat.ME",
       "econ.EM"
     ],
-    "primary_category": "econ.EM",
+    "primary_category": "stat.ME",
     "push_dates": [
       "2026-11-26"
     ],
@@ -6312,5 +6312,113 @@
       "2026-12-02"
     ],
     "title": "Robust treatment estimation with high-dimensional controls"
+  },
+  "2612.02713": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Attention to Quantiles: Statistical Theory for Regularized SGD"
+  },
+  "2612.02894": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Forecast Information: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement"
+  },
+  "2612.03305": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data"
+  },
+  "2612.03805": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Factors as Transmission Patterns"
+  },
+  "2612.04003": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Difference-in-Differences with Neighbourhood Interference and Cross-Section Dependence"
+  },
+  "2612.04031": {
+    "categories": [
+      "cs.CE",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts"
+  },
+  "2612.04836": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare"
+  },
+  "2612.05165": {
+    "categories": [
+      "q-fin.GN",
+      "cs.CL",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation"
+  },
+  "2612.05536": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "Mixed-Frequency Considerations for Functional VARs"
+  },
+  "2612.06149": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-04"
+    ],
+    "title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models"
   }
 }
