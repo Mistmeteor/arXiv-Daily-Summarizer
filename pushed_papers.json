@@ -6399,6 +6399,27 @@
     ],
     "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare"
   },
+  "2612.04964": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "A Lagrangian Framework with Faster Ergodic and Nonergodic Convergence Rates for Convex Optimization"
+  },
+  "2612.04985": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier"
+  },
   "2612.05165": {
     "categories": [
       "q-fin.GN",
@@ -6411,6 +6432,18 @@
     ],
     "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation"
   },
+  "2612.05357": {
+    "categories": [
+      "cs.LG",
+      "q-fin.CP",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting"
+  },
   "2612.05536": {
     "categories": [
       "econ.EM"
@@ -6421,6 +6454,51 @@
     ],
     "title": "Mixed-Frequency Considerations for Functional VARs"
   },
+  "2612.05938": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Stewart Index in raise regression: detecting and dealing with multicollinearity"
+  },
+  "2612.06084": {
+    "categories": [
+      "math.DS",
+      "math.OC",
+      "math.RA",
+      "math.SP",
+      "q-bio.NC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks"
+  },
+  "2612.06094": {
+    "categories": [
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Optimal Reduced-Dimension Sequential Fusion Filtering of $β$-quaternion Signals under Fading Measurements, Mixed Attacks, and Correlated Noises"
+  },
+  "2612.06107": {
+    "categories": [
+      "stat.ME",
+      "stat.CO"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Efficient Sample Size Determination with Net Benefit"
+  },
   "2612.06149": {
     "categories": [
       "econ.EM"
@@ -6430,5 +6508,43 @@
       "2026-12-04"
     ],
     "title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models"
+  },
+  "2612.06154": {
+    "categories": [
+      "math.MG",
+      "cs.CG",
+      "math.AT",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "TEMPLE: Coarse and Uniform Local Linear Embeddings of Persistence Measures, and Which Windows Detect a Difference"
+  },
+  "2612.06223": {
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning"
+  },
+  "2612.06230": {
+    "categories": [
+      "math.ST",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-06"
+    ],
+    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression"
   }
 }
