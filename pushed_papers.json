@@ -6355,6 +6355,17 @@
     ],
     "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data"
   },
+  "2612.03335": {
+    "categories": [
+      "math.ST",
+      "cs.DS"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Improved Recovery of Planted Spanning Trees and Perfect Matchings via Noisy Maximum Likelihood"
+  },
   "2612.03805": {
     "categories": [
       "econ.EM"
@@ -6546,5 +6557,97 @@
       "2026-12-06"
     ],
     "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression"
+  },
+  "2612.06442": {
+    "categories": [
+      "math.MG",
+      "cs.IT",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "A proof and some consequences of the spherical cap conjecture"
+  },
+  "2612.06557": {
+    "categories": [
+      "cs.LG",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Optimal Regret-Inference Tradeoffs in Bandits: A Geometric Characterization"
+  },
+  "2612.06569": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Inconsistency of Deep Random Forests"
+  },
+  "2612.06617": {
+    "categories": [
+      "cs.IT",
+      "cs.CR",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Hypothesis Testing Methods for Differential Privacy Compositions"
+  },
+  "2612.06698": {
+    "categories": [
+      "stat.ME",
+      "cs.IT",
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Band-Edge Aliasing and Whittle Estimation"
+  },
+  "2612.06863": {
+    "categories": [
+      "stat.ME",
+      "stat.CO"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "DGPType: A Lean-Verified Assumption Checker for Statistical Data-Generating Processes"
+  },
+  "2612.06864": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "MARV: MultivAriate exponential family-based SKAT and Burden tests for Rare Variant association analysis"
+  },
+  "2612.06913": {
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-07"
+    ],
+    "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention"
   }
 }
