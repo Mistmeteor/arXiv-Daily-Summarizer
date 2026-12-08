@@ -6228,7 +6228,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "title": "Variational autoencoders for anomaly detection in choice modelling datasets"
   },
@@ -6649,5 +6650,108 @@
       "2026-12-07"
     ],
     "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention"
+  },
+  "2612.07524": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "physics.ao-ph"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Average first, then normalise: Pitfalls of relative scores in forecast evaluation"
+  },
+  "2612.07557": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring"
+  },
+  "2612.07826": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
+  },
+  "2612.08511": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "The evolution of econometric methods: AI-augmented topic modeling"
+  },
+  "2612.09270": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out"
+  },
+  "2612.09876": {
+    "categories": [
+      "cs.SI",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Finding Lorelei? A Tensor-Spectral Approach to Protest Cycles"
+  },
+  "2612.10038": {
+    "categories": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Generalized Covariance Online Estimator and Sample Split Inference"
+  },
+  "2612.11415": {
+    "categories": [
+      "stat.CO",
+      "cs.HC",
+      "cs.SE",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "Chat-First Data Analytics"
+  },
+  "2612.11551": {
+    "categories": [
+      "math.ST",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-08"
+    ],
+    "title": "High-dimensional moderate deviations and Gaussian bootstrap over rectangles"
   }
 }
