@@ -6753,5 +6753,115 @@
       "2026-12-08"
     ],
     "title": "High-dimensional moderate deviations and Gaussian bootstrap over rectangles"
+  },
+  "2612.12253": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Correcting Mortality Bias in Population Health Comparisons"
+  },
+  "2612.12378": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Specification Tests for Binary Response Panel Models"
+  },
+  "2612.12556": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "LUR Framework: Solving Nonconvex Inequality-Constrained Problems with Unconstrained Algorithms at Their Optimal Rates"
+  },
+  "2612.13344": {
+    "categories": [
+      "math.NA",
+      "cs.LG",
+      "math.AP"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Kružkov-Entropy Training of Unsupervised Neural Finite-Volume Solvers for Scalar Conservation Laws"
+  },
+  "2612.13394": {
+    "categories": [
+      "math.NA",
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Learning Spatial Priors on Unstructured Meshes for Electrocardiographic Imaging"
+  },
+  "2612.13427": {
+    "categories": [
+      "cs.IR",
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems"
+  },
+  "2612.13456": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Geodesic Methods for Constraint-Preserving Optimization via Parametrization-Induced Geometry"
+  },
+  "2612.13515": {
+    "categories": [
+      "stat.ME",
+      "math.ST",
+      "stat.AP"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Fast Detection of Abrupt Changes in Epidemiological Models"
+  },
+  "2612.13550": {
+    "categories": [
+      "stat.ME",
+      "stat.AP"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Do Investment Allocations Add Predictive Information About GDP Share Changes?"
+  },
+  "2612.13635": {
+    "categories": [
+      "math.PR",
+      "astro-ph.EP",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-09"
+    ],
+    "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs"
   }
 }
