@@ -6863,5 +6863,114 @@
       "2026-12-09"
     ],
     "title": "Giants in Motion: Dynamic Percolation and Broadcasting in Interacting Mobile Geometric Graphs"
+  },
+  "2612.13809": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Factor-Augmented Local Projections with External Instruments"
+  },
+  "2612.13858": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Structural density estimation under endogeneity"
+  },
+  "2612.14032": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Quantile Treatment Effects by Propensity Score Matching"
+  },
+  "2612.14045": {
+    "categories": [
+      "econ.EM",
+      "econ.TH",
+      "math.OC"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Equilibrium with Differentiated Products as the Quantile Function of the Economy"
+  },
+  "2612.14104": {
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "On Instrument Selection Under Heterogeneity"
+  },
+  "2612.14486": {
+    "categories": [
+      "cs.CE",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions"
+  },
+  "2612.15087": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Approximately Parallel Trends"
+  },
+  "2612.15145": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Functional Difference-in-Differences"
+  },
+  "2612.15204": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts"
+  },
+  "2612.15235": {
+    "categories": [
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-10"
+    ],
+    "title": "Adapted Wasserstein regression: a framework for time-dependent distribution-valued data"
   }
 }

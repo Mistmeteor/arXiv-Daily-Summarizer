@@ -4762,7 +4762,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.25238v1",
     "primary_category": "econ.EM",
     "published": "2026-11-18T22:15:30+00:00",
-    "quality_score": -3.3999999999999995,
+    "quality_score": -3.7,
     "title": "Stability Bands for Feature Attribution: The Core, the Nucleolus and the Bargaining Set of Explained-Variance Games"
   },
   "2611.25253": {
@@ -4776,7 +4776,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.25253v1",
     "primary_category": "econ.EM",
     "published": "2026-11-18T22:38:36+00:00",
-    "quality_score": -3.3999999999999995,
+    "quality_score": -3.7,
     "title": "Informative Local Average Treatment Effects Using Propensity Scores"
   },
   "2611.25420": {
@@ -4790,7 +4790,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.25420v1",
     "primary_category": "econ.EM",
     "published": "2026-11-19T02:59:51+00:00",
-    "quality_score": -2.3999999999999995,
+    "quality_score": -2.7,
     "title": "Structural Fine-Tuning under Economic Restrictions"
   },
   "2611.25702": {
@@ -4804,7 +4804,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.25702v1",
     "primary_category": "econ.EM",
     "published": "2026-11-19T08:16:58+00:00",
-    "quality_score": -3.0999999999999996,
+    "quality_score": -3.7,
     "title": "The Statistical Cost of Second-Order Orthogonality"
   },
   "2611.25951": {
@@ -4818,7 +4818,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.25951v1",
     "primary_category": "econ.EM",
     "published": "2026-11-19T11:37:45+00:00",
-    "quality_score": -2.0999999999999996,
+    "quality_score": -2.3999999999999995,
     "title": "Measuring climate credibility? Talk, emissions, and corporate debt composition"
   },
   "2611.26410": {
@@ -4835,7 +4835,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.26410v2",
     "primary_category": "econ.EM",
     "published": "2026-11-19T16:59:34+00:00",
-    "quality_score": -1.5999999999999996,
+    "quality_score": -1.8999999999999995,
     "title": "Statistical Inference with Ill-Conditioned Random Weight Neural Network Sieves"
   },
   "2611.28297": {
@@ -4849,7 +4849,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.28297v1",
     "primary_category": "econ.EM",
     "published": "2026-11-20T20:28:39+00:00",
-    "quality_score": -2.8,
+    "quality_score": -3.0999999999999996,
     "title": "Measuring Colombia's Informal Output: Relative Earnings and Identification in a Bayesian Two-Sector Model, 1993-2026"
   },
   "2611.28301": {
@@ -4866,7 +4866,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.28301v1",
     "primary_category": "econ.EM",
     "published": "2026-11-20T20:43:00+00:00",
-    "quality_score": -2.3,
+    "quality_score": -2.5999999999999996,
     "title": "Skew-Symmetric Factor Models"
   },
   "2611.28457": {
@@ -4881,7 +4881,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.28457v1",
     "primary_category": "econ.EM",
     "published": "2026-11-21T01:22:46+00:00",
-    "quality_score": -2.8,
+    "quality_score": -3.0999999999999996,
     "title": "Decision Theory with Degree of Membership in the State Space"
   },
   "2611.29074": {
@@ -4895,7 +4895,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29074v1",
     "primary_category": "econ.EM",
     "published": "2026-11-21T22:33:22+00:00",
-    "quality_score": -3.5,
+    "quality_score": -3.8,
     "title": "Quadratic Forms of Multivariate $t$-Distributions"
   },
   "2611.29632": {
@@ -4909,7 +4909,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29632v1",
     "primary_category": "econ.EM",
     "published": "2026-11-22T17:29:04+00:00",
-    "quality_score": -2.2,
+    "quality_score": -2.5,
     "title": "Probability-Feasible Historical Transport: Sharp Bounds and Falsification Tests for Distributional Pre-Trend Designs"
   },
   "2611.29747": {
@@ -4924,7 +4924,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29747v1",
     "primary_category": "econ.EM",
     "published": "2026-11-22T20:22:11+00:00",
-    "quality_score": -2.2,
+    "quality_score": -2.5,
     "title": "Sharpe Ratio Inference after Machine Learning"
   },
   "2611.29797": {
@@ -4941,7 +4941,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29797v1",
     "primary_category": "econ.EM",
     "published": "2026-11-22T21:59:01+00:00",
-    "quality_score": -2.2,
+    "quality_score": -2.5,
     "title": "Shadow economy as a null set. Measure-theoretic approach to shadow economy"
   },
   "2611.29833": {
@@ -4956,7 +4956,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29833v1",
     "primary_category": "econ.EM",
     "published": "2026-11-22T23:28:06+00:00",
-    "quality_score": -2.2,
+    "quality_score": -2.5,
     "title": "Computational Strategies for Mixed Logit Estimation Automatic Differentiation, GPU Computing, and Floating-Point Precision"
   },
   "2611.30045": {
@@ -4971,7 +4971,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.30045v1",
     "primary_category": "econ.EM",
     "published": "2026-11-23T04:50:31+00:00",
-    "quality_score": -2.2,
+    "quality_score": -2.5,
     "title": "The Entangled Veil: Why Redistribution Requires a New Language"
   },
   "2611.30595": {
@@ -4986,7 +4986,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.30595v1",
     "primary_category": "econ.EM",
     "published": "2026-11-23T12:32:40+00:00",
-    "quality_score": -1.4,
+    "quality_score": -1.7000000000000002,
     "title": "Adaptive experiments with observational data: Efficient experimental design and asymptotic time-uniform inference for long-term treatment effects"
   },
   "2611.30599": {
@@ -5001,7 +5001,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.30599v2",
     "primary_category": "econ.EM",
     "published": "2026-11-23T12:36:00+00:00",
-    "quality_score": -1.9,
+    "quality_score": -2.2,
     "title": "What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects"
   },
   "2611.30998": {
@@ -5016,7 +5016,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.30998v1",
     "primary_category": "econ.EM",
     "published": "2026-11-23T16:50:51+00:00",
-    "quality_score": -1.9,
+    "quality_score": -2.2,
     "title": "Spurious Information in Large Markets: Random Matrix Laws for Entropy, Mutual Information and the Value of Information"
   },
   "2611.31707": {
@@ -5031,7 +5031,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.31707v1",
     "primary_category": "econ.EM",
     "published": "2026-11-23T23:55:09+00:00",
-    "quality_score": -1.9,
+    "quality_score": -2.2,
     "title": "An entropy-adjusted invariant likelihood for incidental parameters"
   },
   "2611.33069": {
@@ -5046,7 +5046,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33069v1",
     "primary_category": "econ.EM",
     "published": "2026-11-24T18:07:07+00:00",
-    "quality_score": -2.0999999999999996,
+    "quality_score": -2.4,
     "title": "Pragmatic Deeply Debiased ML"
   },
   "2611.33187": {
@@ -5076,7 +5076,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33203v1",
     "primary_category": "econ.EM",
     "published": "2026-11-19T08:44:16+00:00",
-    "quality_score": -5.1,
+    "quality_score": -5.7,
     "title": "Comments on \"Jackknife Standard Errors for Clustered Regression\""
   },
   "2611.33204": {
@@ -5090,7 +5090,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33204v1",
     "primary_category": "econ.EM",
     "published": "2026-11-19T15:15:08+00:00",
-    "quality_score": -2.0999999999999996,
+    "quality_score": -2.3999999999999995,
     "title": "Yardstick competition and spatial spillovers of economic infrastructure: a spatial panel analysis of cameroonian regions"
   },
   "2611.33265": {
@@ -5104,7 +5104,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33265v1",
     "primary_category": "econ.EM",
     "published": "2026-11-24T18:54:34+00:00",
-    "quality_score": -1.5999999999999996,
+    "quality_score": -1.9,
     "title": "Do Language Models Mix? Experimental Evidence from Asymmetric Matching Pennies"
   },
   "2611.33350": {
@@ -5119,7 +5119,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33350v1",
     "primary_category": "econ.EM",
     "published": "2026-11-24T19:37:54+00:00",
-    "quality_score": -1.5999999999999996,
+    "quality_score": -1.9,
     "title": "Geodesic Causal Forests: Learning Heterogeneous Treatment Effects for Random Objects"
   },
   "2611.33978": {
@@ -5133,7 +5133,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.33978v1",
     "primary_category": "econ.EM",
     "published": "2026-11-25T08:39:42+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.9,
     "title": "Will national renewable costs continue declining?"
   },
   "2611.34081": {
@@ -5148,7 +5148,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.34081v1",
     "primary_category": "econ.EM",
     "published": "2026-11-25T09:49:26+00:00",
-    "quality_score": -0.2999999999999998,
+    "quality_score": -0.8999999999999999,
     "title": "Gaussian Process Stochastic Frontiers with Two-Way Fixed Effects"
   },
   "2611.34423": {
@@ -5162,7 +5162,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.34423v2",
     "primary_category": "econ.EM",
     "published": "2026-11-25T14:12:25+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.5999999999999996,
     "title": "Reading the Room with AI: FOMC Deliberation and Growth-at-Risk"
   },
   "2611.35143": {
@@ -5176,7 +5176,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35143v1",
     "primary_category": "econ.EM",
     "published": "2026-11-25T19:33:43+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.5999999999999996,
     "title": "The congestion cost of electricity trade: Empirical evidence from German redispatch"
   },
   "2611.35144": {
@@ -5192,7 +5192,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35144v1",
     "primary_category": "econ.EM",
     "published": "2026-11-25T19:34:20+00:00",
-    "quality_score": -0.2999999999999998,
+    "quality_score": -0.5999999999999996,
     "title": "Two-Way Fixed-Effects Panel Quantile Regression"
   },
   "2611.35238": {
@@ -5206,7 +5206,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35238v2",
     "primary_category": "econ.EM",
     "published": "2026-11-25T21:20:39+00:00",
-    "quality_score": -0.2999999999999998,
+    "quality_score": -0.5999999999999996,
     "title": "AMXL-z: Modeling taste heterogeneity in large-scale GPS data with an application to public EV charging"
   },
   "2611.35281": {
@@ -5220,7 +5220,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35281v1",
     "primary_category": "econ.EM",
     "published": "2026-11-25T22:35:32+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.5999999999999996,
     "title": "Targeted Feasible Generalized Least Squares"
   },
   "2611.35350": {
@@ -5234,7 +5234,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35350v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T00:07:09+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.5999999999999996,
     "title": "Identifying the Discount Factor in Dynamic Discrete Choice with Backward Autoregressions"
   },
   "2611.35433": {
@@ -5248,7 +5248,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35433v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T02:31:39+00:00",
-    "quality_score": -1.2999999999999998,
+    "quality_score": -1.5999999999999996,
     "title": "Counterfactual Revenues in Ascending Auctions: Estimation and Inference"
   },
   "2611.35560": {
@@ -5264,7 +5264,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35560v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T05:13:02+00:00",
-    "quality_score": -0.7999999999999998,
+    "quality_score": -1.0999999999999996,
     "title": "Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry"
   },
   "2611.35570": {
@@ -5280,7 +5280,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35570v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T05:25:35+00:00",
-    "quality_score": 0.20000000000000018,
+    "quality_score": -0.09999999999999964,
     "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes"
   },
   "2611.35681": {
@@ -5294,7 +5294,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35681v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T07:32:57+00:00",
-    "quality_score": -1.0,
+    "quality_score": -1.5999999999999996,
     "title": "Simulation of Social Acceptance and Information Cascades in Aquifer Thermal Energy Storage (ATES) Adoption: A Multiplex Agent-Based Modeling Approach"
   },
   "2611.35915": {
@@ -5308,7 +5308,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.35915v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T11:09:51+00:00",
-    "quality_score": 0.0,
+    "quality_score": -0.2999999999999998,
     "title": "Do Firm Effects Add Up?"
   },
   "2611.36087": {
@@ -5322,7 +5322,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.36087v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T13:36:07+00:00",
-    "quality_score": -1.0,
+    "quality_score": -1.2999999999999998,
     "title": "Regression Model Checks Using Data-Dependent Partitions"
   },
   "2611.36618": {
@@ -5337,7 +5337,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.36618v1",
     "primary_category": "econ.EM",
     "published": "2026-11-26T20:16:01+00:00",
-    "quality_score": 0.0,
+    "quality_score": -0.2999999999999998,
     "title": "Roy Models in Centralized Assignment Mechanisms"
   },
   "2611.36747": {
@@ -5351,7 +5351,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.36747v1",
     "primary_category": "econ.EM",
     "published": "2026-11-27T00:34:42+00:00",
-    "quality_score": -1.0,
+    "quality_score": -1.2999999999999998,
     "title": "Systemic Correlation by Simple Counting"
   },
   "2611.37116": {
@@ -5369,7 +5369,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.37116v1",
     "primary_category": "econ.EM",
     "published": "2026-11-27T09:06:39+00:00",
-    "quality_score": -0.6999999999999997,
+    "quality_score": -1.2999999999999998,
     "title": "Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data"
   },
   "2611.37174": {
@@ -5384,7 +5384,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.37174v1",
     "primary_category": "econ.EM",
     "published": "2026-11-27T10:07:06+00:00",
-    "quality_score": 0.30000000000000027,
+    "quality_score": 0.0,
     "title": "Power play: how structural shocks drive European electricity markets"
   },
   "2611.37598": {
@@ -5399,7 +5399,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.37598v1",
     "primary_category": "econ.EM",
     "published": "2026-11-27T15:18:31+00:00",
-    "quality_score": -0.6999999999999997,
+    "quality_score": -1.0,
     "title": "Bootstrap Likelihood Ratio Tests: Quotient Geometry and Conditional Inference"
   },
   "2611.38545": {
@@ -5413,7 +5413,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.38545v1",
     "primary_category": "econ.EM",
     "published": "2026-11-28T05:41:52+00:00",
-    "quality_score": -0.6999999999999997,
+    "quality_score": -1.0,
     "title": "Identification Preserving Estimation with Nonparametric/Machine Learning Generated Conditioning Variables"
   },
   "2611.38608": {
@@ -5429,7 +5429,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.38608v1",
     "primary_category": "econ.EM",
     "published": "2026-11-28T07:30:54+00:00",
-    "quality_score": 0.6000000000000001,
+    "quality_score": 0.0,
     "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs"
   },
   "2611.39336": {
@@ -5443,7 +5443,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.39336v1",
     "primary_category": "econ.EM",
     "published": "2026-11-29T04:49:39+00:00",
-    "quality_score": 0.6000000000000001,
+    "quality_score": 0.30000000000000027,
     "title": "Design-Based Inference with AI Predictions"
   },
   "2611.39895": {
@@ -5458,7 +5458,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.39895v1",
     "primary_category": "econ.EM",
     "published": "2026-11-29T17:15:59+00:00",
-    "quality_score": -0.10000000000000009,
+    "quality_score": -0.3999999999999999,
     "title": "Optimization of Material Selection for Modular Buildings"
   },
   "2611.40624": {
@@ -5473,7 +5473,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.40624v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T07:52:54+00:00",
-    "quality_score": 1.2000000000000002,
+    "quality_score": 0.6000000000000001,
     "title": "An asymmetric gap: entropy, Kullback-Leibler divergence and the gender wage distribution in India's casual labor market"
   },
   "2611.41495": {
@@ -5487,7 +5487,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.41495v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T16:04:59+00:00",
-    "quality_score": 1.2000000000000002,
+    "quality_score": 0.8999999999999999,
     "title": "sysbreak: An R Package for Structural Breaks in a System of Equations"
   },
   "2611.41652": {
@@ -5501,7 +5501,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.41652v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T17:11:27+00:00",
-    "quality_score": 1.7000000000000002,
+    "quality_score": 1.4,
     "title": "Variational autoencoders for anomaly detection in choice modelling datasets"
   },
   "2611.41833": {
@@ -5518,7 +5518,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.41833v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T18:33:21+00:00",
-    "quality_score": 1.2000000000000002,
+    "quality_score": 0.8999999999999999,
     "title": "Two Faces of Financial Chaos"
   },
   "2611.41857": {
@@ -5532,7 +5532,7 @@
     "pdf_url": "https://arxiv.org/pdf/2611.41857v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T18:42:32+00:00",
-    "quality_score": 0.7000000000000002,
+    "quality_score": 0.3999999999999999,
     "title": "Distribution-Aligned M-Estimation"
   },
   "2612.00350": {
@@ -5547,7 +5547,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.00350v1",
     "primary_category": "econ.EM",
     "published": "2026-11-30T20:52:55+00:00",
-    "quality_score": 0.20000000000000018,
+    "quality_score": -0.10000000000000009,
     "title": "Root-$n$ Asymptotically Normal Estimation of Unconditional Quantile Partial Effects"
   },
   "2612.00749": {
@@ -5563,7 +5563,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.00749v1",
     "primary_category": "econ.EM",
     "published": "2026-12-01T02:22:54+00:00",
-    "quality_score": 1.2000000000000002,
+    "quality_score": 0.8999999999999999,
     "title": "Probabilistic forecasting with exogenous predictors and tempered fractional dynamics"
   },
   "2612.01415": {
@@ -5580,7 +5580,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.01415v1",
     "primary_category": "econ.EM",
     "published": "2026-12-01T09:45:16+00:00",
-    "quality_score": 1.0,
+    "quality_score": 0.3999999999999999,
     "title": "Efficient learning using U-statistics with a valid instrumental variable"
   },
   "2612.02095": {
@@ -5595,7 +5595,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.02095v1",
     "primary_category": "econ.EM",
     "published": "2026-12-01T15:51:14+00:00",
-    "quality_score": 0.5,
+    "quality_score": 0.20000000000000018,
     "title": "Robust treatment estimation with high-dimensional controls"
   },
   "2612.02713": {
@@ -5611,7 +5611,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.02713v1",
     "primary_category": "econ.EM",
     "published": "2026-12-01T20:27:02+00:00",
-    "quality_score": 2.0,
+    "quality_score": 1.7000000000000002,
     "title": "Attention to Quantiles: Statistical Theory for Regularized SGD"
   },
   "2612.02894": {
@@ -5625,7 +5625,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.02894v1",
     "primary_category": "econ.EM",
     "published": "2026-12-01T23:32:39+00:00",
-    "quality_score": 0.5,
+    "quality_score": 0.20000000000000018,
     "title": "Forecast Information: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement"
   },
   "2612.03305": {
@@ -5639,7 +5639,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.03305v1",
     "primary_category": "econ.EM",
     "published": "2026-12-02T07:19:54+00:00",
-    "quality_score": 1.8,
+    "quality_score": 1.2000000000000002,
     "title": "Cloudy With A Chance of Significance: Specification Search and the Illusion of Exogeneity in Remotely Sensed Weather Data"
   },
   "2612.03805": {
@@ -5653,7 +5653,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.03805v1",
     "primary_category": "econ.EM",
     "published": "2026-12-02T13:16:54+00:00",
-    "quality_score": 0.30000000000000004,
+    "quality_score": 0.0,
     "title": "Factors as Transmission Patterns"
   },
   "2612.04003": {
@@ -5667,7 +5667,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.04003v1",
     "primary_category": "econ.EM",
     "published": "2026-12-02T15:26:25+00:00",
-    "quality_score": 0.8,
+    "quality_score": 0.5,
     "title": "Difference-in-Differences with Neighbourhood Interference and Cross-Section Dependence"
   },
   "2612.04031": {
@@ -5684,7 +5684,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.04031v1",
     "primary_category": "econ.EM",
     "published": "2026-12-02T15:41:26+00:00",
-    "quality_score": 1.3,
+    "quality_score": 1.0,
     "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts"
   },
   "2612.04836": {
@@ -5699,7 +5699,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.04836v1",
     "primary_category": "econ.EM",
     "published": "2026-12-03T02:15:25+00:00",
-    "quality_score": 1.8,
+    "quality_score": 1.5,
     "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare"
   },
   "2612.05165": {
@@ -5715,7 +5715,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.05165v1",
     "primary_category": "econ.EM",
     "published": "2026-12-03T07:42:42+00:00",
-    "quality_score": 2.1,
+    "quality_score": 1.5,
     "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation"
   },
   "2612.05536": {
@@ -5729,7 +5729,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.05536v1",
     "primary_category": "econ.EM",
     "published": "2026-12-03T11:52:34+00:00",
-    "quality_score": 2.1,
+    "quality_score": 1.8,
     "title": "Mixed-Frequency Considerations for Functional VARs"
   },
   "2612.06149": {
@@ -5743,7 +5743,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.06149v2",
     "primary_category": "econ.EM",
     "published": "2026-12-03T17:41:55+00:00",
-    "quality_score": 1.1,
+    "quality_score": 0.8,
     "title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models"
   },
   "2612.06569": {
@@ -5758,7 +5758,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.06569v1",
     "primary_category": "econ.EM",
     "published": "2026-12-03T21:55:36+00:00",
-    "quality_score": 2.1,
+    "quality_score": 1.8,
     "title": "Inconsistency of Deep Random Forests"
   },
   "2612.06698": {
@@ -5775,7 +5775,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.06698v1",
     "primary_category": "econ.EM",
     "published": "2026-12-04T01:37:46+00:00",
-    "quality_score": 1.1,
+    "quality_score": 0.8,
     "title": "Band-Edge Aliasing and Whittle Estimation"
   },
   "2612.07524": {
@@ -5791,7 +5791,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.07524v1",
     "primary_category": "econ.EM",
     "published": "2026-12-04T14:07:29+00:00",
-    "quality_score": 2.9,
+    "quality_score": 2.6,
     "title": "Average first, then normalise: Pitfalls of relative scores in forecast evaluation"
   },
   "2612.07557": {
@@ -5806,7 +5806,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.07557v1",
     "primary_category": "econ.EM",
     "published": "2026-12-04T14:31:35+00:00",
-    "quality_score": 2.9,
+    "quality_score": 2.6,
     "title": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring"
   },
   "2612.07787": {
@@ -5820,7 +5820,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.07787v1",
     "primary_category": "econ.EM",
     "published": "2026-12-04T16:45:35+00:00",
-    "quality_score": 1.4,
+    "quality_score": 1.1,
     "title": "Identification and Estimation of Social Interactions in Binary Choice Games with Egocentric Network Data"
   },
   "2612.07826": {
@@ -5836,7 +5836,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.07826v1",
     "primary_category": "econ.EM",
     "published": "2026-12-04T17:11:49+00:00",
-    "quality_score": 1.4,
+    "quality_score": 1.1,
     "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series"
   },
   "2612.08084": {
@@ -5867,7 +5867,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.08511v1",
     "primary_category": "econ.EM",
     "published": "2026-12-05T03:11:15+00:00",
-    "quality_score": 2.4,
+    "quality_score": 2.1,
     "title": "The evolution of econometric methods: AI-augmented topic modeling"
   },
   "2612.09270": {
@@ -5883,7 +5883,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.09270v1",
     "primary_category": "econ.EM",
     "published": "2026-12-06T00:31:57+00:00",
-    "quality_score": 2.7,
+    "quality_score": 2.4,
     "title": "Bias-reduced covariate adjustment for survival outcomes in randomized controlled trials with leave-one-out"
   },
   "2612.09876": {
@@ -5898,7 +5898,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.09876v1",
     "primary_category": "econ.EM",
     "published": "2026-12-06T16:53:35+00:00",
-    "quality_score": 2.5,
+    "quality_score": 1.7,
     "title": "Finding Lorelei? A Tensor-Spectral Approach to Protest Cycles"
   },
   "2612.10038": {
@@ -5913,7 +5913,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.10038v1",
     "primary_category": "econ.EM",
     "published": "2026-12-06T21:51:35+00:00",
-    "quality_score": 2.5,
+    "quality_score": 1.7,
     "title": "Generalized Covariance Online Estimator and Sample Split Inference"
   },
   "2612.11415": {
@@ -5930,7 +5930,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11415v1",
     "primary_category": "econ.EM",
     "published": "2026-12-07T16:28:03+00:00",
-    "quality_score": 3.0,
+    "quality_score": 2.0,
     "title": "Chat-First Data Analytics"
   },
   "2612.11551": {
@@ -5945,7 +5945,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.11551v1",
     "primary_category": "econ.EM",
     "published": "2026-12-07T17:34:29+00:00",
-    "quality_score": 3.5,
+    "quality_score": 2.5,
     "title": "High-dimensional moderate deviations and Gaussian bootstrap over rectangles"
   },
   "2612.12253": {
@@ -5959,7 +5959,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12253v1",
     "primary_category": "econ.EM",
     "published": "2026-12-08T00:35:50+00:00",
-    "quality_score": 3.5,
+    "quality_score": 2.5,
     "title": "Correcting Mortality Bias in Population Health Comparisons"
   },
   "2612.12378": {
@@ -5973,7 +5973,7 @@
     "pdf_url": "https://arxiv.org/pdf/2612.12378v1",
     "primary_category": "econ.EM",
     "published": "2026-12-08T03:14:20+00:00",
-    "quality_score": 4.5,
+    "quality_score": 3.5,
     "title": "Specification Tests for Binary Response Panel Models"
   },
   "2612.13427": {
@@ -5989,7 +5989,142 @@
     "pdf_url": "https://arxiv.org/pdf/2612.13427v1",
     "primary_category": "econ.EM",
     "published": "2026-12-08T16:05:13+00:00",
-    "quality_score": 6.0,
+    "quality_score": 4.5,
     "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems"
+  },
+  "2612.13809": {
+    "abstract": "This paper studies factor-augmented local projections with external instruments (FA-LP-IV) in a dynamic factor model in which the outcome, the policy variable, and the controls are all measured with error. The two-step FA-LP-IV estimator, based on principal components and two-stage least squares, is consistent and asymptotically normal, unaffected in the limit by factor estimation error. Relative to standard LP-IV, factor augmentation weakens the exogeneity condition required for identification, makes the heteroskedasticity-robust standard error sufficient for inference without lag augmentation while improving efficiency, and increases effective instrument strength. These results hold even when the LP-IV controls, if measured without error, carry the same information as the factors and thus go beyond the usual informational motivation for factor augmentation. Monte Carlo simulations demonstrate these advantages at a realistic sample size. In an empirical application to the effects of monetary policy shocks, factor augmentation shortens confidence intervals for the price-level response by 21% to 38%, whereas adding observable controls to LP-IV introduces more noise than information, widening confidence intervals and weakening the instrument.",
+    "authors": "Zhan Shi",
+    "categories": [
+      "econ.EM"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.13809v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.13809v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-08T18:01:50+00:00",
+    "quality_score": 3.5,
+    "title": "Factor-Augmented Local Projections with External Instruments"
+  },
+  "2612.13858": {
+    "abstract": "We develop techniques for estimation and inference on the structural density, the derivative of the distribution structural function, in a triangular model. We compare two estimators built on the same distribution regression: one smooths the estimated distribution structural function with local polynomials, the other differentiates the moment conditions. Both estimators coincide asymptotically for the local cubic specifications for which robust bias correction yields uniform confidence bands with asymptotically exact coverage. Simulations and applications to Engel curves and to a distributional Mincer earnings equation show the usefulness in finite samples.",
+    "authors": "Alexander Mayer, Dominik Wied",
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.13858v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.13858v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-08T19:01:41+00:00",
+    "quality_score": 3.5,
+    "title": "Structural density estimation under endogeneity"
+  },
+  "2612.14032": {
+    "abstract": "Propensity-score matching is among the most widely used tools in applied causal inference, but its sampling theory has largely focused on average effects, while many empirical questions concern how treatment shifts different parts of the outcome distribution. We derive limit theory for nearest-neighbor matching estimators of quantile treatment effects and quantile treatment effects on the treated by using propensity-score matches to estimate counterfactual distribution functions and then inverting these estimates. With a fixed number of matches, we characterize the variance and show how estimating the propensity score changes it. For effects on the treated, local changes in treatment-assignment probabilities also change the composition of the treated population and hence its target quantiles. The resulting additional variance term is absent from the overall quantile effect, so estimating the propensity score may either increase or decrease the asymptotic variance for effects on the treated. We also study a growing number of matches and develop practical analytical standard errors and simultaneous confidence bands. We illustrate the methods with an application to inherited family control.",
+    "authors": "Antonio F. Galvao, Ulrich Hounyo, Li Lu",
+    "categories": [
+      "econ.EM"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.14032v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.14032v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-08T22:09:08+00:00",
+    "quality_score": 4.5,
+    "title": "Quantile Treatment Effects by Propensity Score Matching"
+  },
+  "2612.14045": {
+    "abstract": "A continuum of consumers spends a budget on differentiated products in fixed supply. With homothetic preferences, the equilibrium allocation is a quantile function: the optimal-transport map, for a logarithmic cost, from the distribution of consumer characteristics (the reference) to the supply, with the price system as its potential. Homothetic preferences and Shephard's duality are the multiplicative counterparts of quasilinear utility and the Legendre transform, respectively. The reference is identified, not chosen: a consumer's choice depends only on her budget shares, which household surveys record. The quantile regions, centered at equal budget shares, consist of the products bought by the consumers with the least dispersed shares. Market clearing prescribes the Gauss curvature of a convex set, and existence, uniqueness and comparative statics of prices follow. The model is testable, and relative prices after counterfactual changes in population or supply are identified. Existence, uniqueness and identification extend to a continuum of goods.",
+    "authors": "Paul Navas",
+    "categories": [
+      "econ.EM",
+      "econ.TH",
+      "math.OC"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.14045v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.14045v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-08T22:22:36+00:00",
+    "quality_score": 3.5,
+    "title": "Equilibrium with Differentiated Products as the Quantile Function of the Economy"
+  },
+  "2612.14104": {
+    "abstract": "A number of methods are designed to select valid instruments and estimate causal quantities when an unknown, but sufficiently large, subset of available instruments are valid. These include plurality voting, the median of IV estimates, and Lasso-based approaches. These methods are usually motivated by models in which causal effects are homogeneous, which raises the question of whether these methods still estimate meaningful causal quantities when causal effects differ between individuals. We fill this gap by providing a number of positive and negative results. We show that plurality-vote approaches and the Lasso method of Kang et. al. (2016) can fail to recover positively weighted averages of causal effects even when a strict majority of instruments are valid and satisfy first-stage monotonicity. However, we establish that the median of IV estimates of Han (2008) and (with some caveats) the adaptive Lasso method of Windmeijer et. al. (2019) recover positively weighted averages of causal effects when a strict majority of IVs are valid (perhaps after partialling out the other instruments) and monotone. The methods that do estimate positively weighted average effects may nonetheless fail to select valid instruments when effects are heterogeneous.",
+    "authors": "Ben Deaner",
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.14104v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.14104v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-08T23:55:00+00:00",
+    "quality_score": 3.5,
+    "title": "On Instrument Selection Under Heterogeneity"
+  },
+  "2612.14486": {
+    "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+    "authors": "Abhijit Gupta",
+    "categories": [
+      "cs.CE",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.ST",
+      "stat.AP"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.14486v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.14486v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-09T07:22:23+00:00",
+    "quality_score": 4.0,
+    "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions"
+  },
+  "2612.15087": {
+    "abstract": "Canonical event study designs require parallel trends but are also applied when this assumption is hard to defend or pre-trend tests show economically small but significant violations. To rationalize this practice, we reinterpret event studies as function approximation: rather than assuming exact parallel trends, researchers treat the control group's outcome path as a local approximation to the treatment group's counterfactual outcome path. Standard inference is invalid under this interpretation because it ignores uncertainty about the implied approximation error. We develop inference procedures that use pre-treatment data to account for this uncertainty and remain valid when parallel trends hold only approximately.",
+    "authors": "Nikolaj A. Harmon, Timo Schenk, Mikkel Sølvsten",
+    "categories": [
+      "econ.EM"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.15087v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.15087v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-09T14:49:16+00:00",
+    "quality_score": 5.5,
+    "title": "Approximately Parallel Trends"
+  },
+  "2612.15145": {
+    "abstract": "We develop difference-in-differences methods for panel data with curve-valued outcomes. In the canonical simultaneous-adoption design, the functional average treatment effect on the treated is identified under parallel trends imposed pointwise along the curve, and the estimator coincides with the usual two-way fixed effects event-study regression run at every point of the curve. We establish a function-valued central limit theorem for the multi-period event-study process and construct multiplier-bootstrap simultaneous confidence bands. To assess parallel trends, we extend equivalence tests for pre-trends from scalars to curves, allowing researchers to test whether placebo deviations are negligible in the supremum, mean, or root-mean-square norm. The asymptotic theory remains valid when curves are observed on a discrete grid with measurement error after Nadaraya-Watson smoothing. Monte Carlo experiments and an application to London household half-hourly load curves around a time-of-use tariff illustrate the methods. A supplement illustrates staggered cohort contrasts of state wage quantile curves.",
+    "authors": "Florian Heinrichs, Martin Schumann",
+    "categories": [
+      "econ.EM"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.15145v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.15145v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-09T15:26:22+00:00",
+    "quality_score": 4.5,
+    "title": "Functional Difference-in-Differences"
+  },
+  "2612.15204": {
+    "abstract": "We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice.",
+    "authors": "Jan Ditzen, Christina Maschmann, Ovidijus Stauskas",
+    "categories": [
+      "econ.EM"
+    ],
+    "entry_id": "http://arxiv.org/abs/2612.15204v1",
+    "first_seen_at": "2026-12-10",
+    "pdf_url": "https://arxiv.org/pdf/2612.15204v1",
+    "primary_category": "econ.EM",
+    "published": "2026-12-09T15:57:55+00:00",
+    "quality_score": 6.0,
+    "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts"
   }
 }
