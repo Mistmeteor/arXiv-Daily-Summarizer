@@ -6972,5 +6972,119 @@
       "2026-12-10"
     ],
     "title": "Adapted Wasserstein regression: a framework for time-dependent distribution-valued data"
+  },
+  "2612.15700": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups"
+  },
+  "2612.15920": {
+    "categories": [
+      "cond-mat.stat-mech",
+      "econ.EM",
+      "physics.soc-ph"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Two-commodity kinetic exchange: suppressed condensation, heavy tails"
+  },
+  "2612.17028": {
+    "categories": [
+      "eess.SY",
+      "eess.SP",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Existence of Decentralized Sequential Team Equilibrium in POMDPS with Delayed Sharing: Dynamic Programming and Relations to Potential Games"
+  },
+  "2612.17081": {
+    "categories": [
+      "stat.ME",
+      "stat.AP"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Discrete HAR models for persistent count time series"
+  },
+  "2612.17155": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression"
+  },
+  "2612.17164": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments"
+  },
+  "2612.17275": {
+    "categories": [
+      "stat.ME",
+      "q-bio.QM"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation"
+  },
+  "2612.17297": {
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "Gaussian Process Regression with Ordinal Mixed Inputs"
+  },
+  "2612.17321": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "A reliable AI-powered Kaplan-Meier estimator"
+  },
+  "2612.17331": {
+    "categories": [
+      "cs.RO",
+      "eess.SY",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-11"
+    ],
+    "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
   }
 }
