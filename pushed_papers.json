@@ -6997,6 +6997,49 @@
     ],
     "title": "Two-commodity kinetic exchange: suppressed condensation, heavy tails"
   },
+  "2612.16793": {
+    "categories": [
+      "stat.ME",
+      "stat.CO"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "A Cholesky construction for sparse precision matrices: the Sparse-Bartlett distribution"
+  },
+  "2612.16881": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "Residual-Based Tests of Conditional Independence for Random Objects"
+  },
+  "2612.16942": {
+    "categories": [
+      "math.PR",
+      "cs.LG",
+      "math.AP"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits"
+  },
+  "2612.17009": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices"
+  },
   "2612.17028": {
     "categories": [
       "eess.SY",
@@ -7009,6 +7052,17 @@
     ],
     "title": "Existence of Decentralized Sequential Team Equilibrium in POMDPS with Delayed Sharing: Dynamic Programming and Relations to Potential Games"
   },
+  "2612.17043": {
+    "categories": [
+      "math.AP",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "Energy-Guided Functional Flow Matching for Soliton Generation"
+  },
   "2612.17081": {
     "categories": [
       "stat.ME",
@@ -7019,6 +7073,18 @@
       "2026-12-11"
     ],
     "title": "Discrete HAR models for persistent count time series"
+  },
+  "2612.17151": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.PR"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "When can entmax be sampled by additive score noise?"
   },
   "2612.17155": {
     "categories": [
@@ -7041,6 +7107,17 @@
       "2026-12-11"
     ],
     "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments"
+  },
+  "2612.17252": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-12"
+    ],
+    "title": "Which SDE Does Bridge Matching Learn from Time Series?"
   },
   "2612.17275": {
     "categories": [
