@@ -7018,6 +7018,17 @@
     ],
     "title": "Residual-Based Tests of Conditional Independence for Random Objects"
   },
+  "2612.16938": {
+    "categories": [
+      "eess.SY",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-13"
+    ],
+    "title": "From Local to Global Identifiability of Dynamic Networks: Computing and Reducing the Identifiability Degree"
+  },
   "2612.16942": {
     "categories": [
       "math.PR",
@@ -7029,6 +7040,18 @@
       "2026-12-12"
     ],
     "title": "Propagation of chaos for normalized Gaussian attention: noncompact laws and joint limits"
+  },
+  "2612.16989": {
+    "categories": [
+      "math.ST",
+      "math.PR",
+      "math.SP"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-13"
+    ],
+    "title": "Spectral reduction of sample covariance matrices and applications to principal component analysis"
   },
   "2612.17009": {
     "categories": [
