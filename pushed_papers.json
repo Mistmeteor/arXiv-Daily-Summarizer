@@ -7186,5 +7186,113 @@
       "2026-12-11"
     ],
     "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering"
+  },
+  "2612.17666": {
+    "categories": [
+      "cs.LG",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization"
+  },
+  "2612.17677": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Can Machines Learn Weak Signals?"
+  },
+  "2612.17969": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think"
+  },
+  "2612.18353": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Direct and Indirect Effects of Stochastic Interventions under Unmeasured Confounding"
+  },
+  "2612.18562": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation"
+  },
+  "2612.18619": {
+    "categories": [
+      "cs.LG",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen"
+  },
+  "2612.18744": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "A predict-then-optimize framework for commercial-humanitarian airlift assignments under operational uncertainty"
+  },
+  "2612.18796": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Minimum Wage in Production Networks"
+  },
+  "2612.18964": {
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset"
+  },
+  "2612.19021": {
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-14"
+    ],
+    "title": "Individualized predictive uncertainty via distributional random forests"
   }
 }
