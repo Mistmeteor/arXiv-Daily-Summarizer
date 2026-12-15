@@ -7294,5 +7294,110 @@
       "2026-12-14"
     ],
     "title": "Individualized predictive uncertainty via distributional random forests"
+  },
+  "2612.19400": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Pointwise Regime-Specific Copula Controls, Threshold Bias, and Fixed-Threshold-Effect Asymptotics"
+  },
+  "2612.20221": {
+    "categories": [
+      "econ.EM",
+      "stat.CO"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "ssiv: Shift-Share Instrumental Variables in Python"
+  },
+  "2612.20223": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Estimating Local Average Treatment Effects Under Weak Monotonicity"
+  },
+  "2612.20343": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Robust Inference for the Regression Coefficients in Dynamic Panel Data Models"
+  },
+  "2612.20451": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "How much can a short panel reveal about inefficiency? Inference in stochastic frontier models with fixed effects"
+  },
+  "2612.21272": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "A Covariance Structure Approach to Identification and Estimation in Short Linear Panel Regressions with Dynamics, Endogeneity, and Interactive Fixed Effects"
+  },
+  "2612.21755": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Network Priors for Bayesian Vector Autoregressions with Stochastic Volatility"
+  },
+  "2612.21985": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Interactive Effects with a Fixed Number of Units: Identification and Estimation"
+  },
+  "2612.22043": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Estimation and Inference in Panel Models with Grouped Heterogeneity"
+  },
+  "2612.22712": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-15"
+    ],
+    "title": "Shelter choice behavior during travel under sustained threat"
   }
 }
