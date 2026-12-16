@@ -7399,5 +7399,116 @@
       "2026-12-15"
     ],
     "title": "Shelter choice behavior during travel under sustained threat"
+  },
+  "2612.23338": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.CO"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Inference at a Computational Budget for Integrated Likelihood Models"
+  },
+  "2612.23393": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Demand Analysis with Coarse Sales Data"
+  },
+  "2612.23754": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "On a Semi-homogeneous Panel Vector Autoregressive Model"
+  },
+  "2612.24098": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "CUSUM tests of common-break models"
+  },
+  "2612.24323": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Generalised Autoregressive Gamma Processes"
+  },
+  "2612.24439": {
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Multivariate Functional Approximation Neural Networks"
+  },
+  "2612.24683": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction"
+  },
+  "2612.24862": {
+    "categories": [
+      "stat.OT",
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "A Convolutional Framework for Outlier-Resistant Time Series Distance Measures"
+  },
+  "2612.24954": {
+    "categories": [
+      "econ.TH",
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Generic Identification of Finite Luce Mixtures from Menu Variation"
+  },
+  "2612.24973": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-16"
+    ],
+    "title": "Gaussian Mixture Models with Distinct Mean and Covariance Prototypes"
   }
 }
