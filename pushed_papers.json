@@ -7433,6 +7433,38 @@
     ],
     "title": "On a Semi-homogeneous Panel Vector Autoregressive Model"
   },
+  "2612.23775": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "WISH-Net: A Hierarchical Latent Variable Model for Individual-Specific Network Associations with Outcomes"
+  },
+  "2612.23958": {
+    "categories": [
+      "stat.ME",
+      "math.ST",
+      "stat.AP"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Change-Point Detection with the Shortest Hamiltonian Path: Exact Inference and Optimal Localisation in Any Dimension"
+  },
+  "2612.24059": {
+    "categories": [
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Where to check an AI alarm: gold-standard labels inside and outside its footprint"
+  },
   "2612.24098": {
     "categories": [
       "econ.EM",
@@ -7443,6 +7475,28 @@
       "2026-12-16"
     ],
     "title": "CUSUM tests of common-break models"
+  },
+  "2612.24153": {
+    "categories": [
+      "cs.LG",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models"
+  },
+  "2612.24223": {
+    "categories": [
+      "math.PR",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Sample covariance matrices under quadratic-form concentration: An anisotropic local law and Tracy-Widom fluctuations at a random edge"
   },
   "2612.24323": {
     "categories": [
@@ -7467,6 +7521,17 @@
     ],
     "title": "Multivariate Functional Approximation Neural Networks"
   },
+  "2612.24489": {
+    "categories": [
+      "stat.ME",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Domain adaptation under label shift with unobserved target responses: a sieve density ratio weighting approach"
+  },
   "2612.24683": {
     "categories": [
       "stat.ML",
@@ -7478,6 +7543,29 @@
     ],
     "title": "Learning Output Partitions for Interpretable and Efficient Multivariate Conformal Prediction"
   },
+  "2612.24697": {
+    "categories": [
+      "cs.CC",
+      "cs.DS",
+      "cs.LG",
+      "math.PR"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Query Complexity and Noise Sensitivity Share a Threshold in the Binary Perceptron"
+  },
+  "2612.24733": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Estimation and Inference for Extremal Quantile Treatment Effects under General Tail Conditions"
+  },
   "2612.24862": {
     "categories": [
       "stat.OT",
@@ -7488,6 +7576,16 @@
       "2026-12-16"
     ],
     "title": "A Convolutional Framework for Outlier-Resistant Time Series Distance Measures"
+  },
+  "2612.24921": {
+    "categories": [
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-17"
+    ],
+    "title": "Causal discovery in linear models via principal skewness analysis"
   },
   "2612.24954": {
     "categories": [
