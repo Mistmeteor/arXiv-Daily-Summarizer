@@ -7608,5 +7608,109 @@
       "2026-12-16"
     ],
     "title": "Gaussian Mixture Models with Distinct Mean and Covariance Prototypes"
+  },
+  "2612.25389": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Generalized Difference-in-Differences: Honest DiD on Two Axes, and Its Regularization Counterpart"
+  },
+  "2612.25411": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Treatment Effect Identification When the Transformation Is Unknown: Generalized Difference-in-Differences over the Box-Cox Family"
+  },
+  "2612.25527": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Local Average Causal Effects with Continuous Treatment and Instrument"
+  },
+  "2612.25730": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Network Causal Trees with Augmented Inverse Probability Weighting under Interference across Clusters"
+  },
+  "2612.25815": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Formalizing fundamentals of econometrics in Lean"
+  },
+  "2612.25877": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Generalized Regression Discontinuity Extrapolation"
+  },
+  "2612.26055": {
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Beyond Stability: Attention-to-MLP Interaction in Infinite-Depth Transformers"
+  },
+  "2612.26423": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Hyperbolic-Type Transformations: Superpositions of Exponential Functions"
+  },
+  "2612.27074": {
+    "categories": [
+      "math.ST",
+      "eess.SY"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "Improved Local Performance Robustness of the XMSE-matching Bayes Estimator over the Empirical Bayes Estimator"
+  },
+  "2612.27186": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-18"
+    ],
+    "title": "A Flexible Item Response Theory Framework for Analysis of Clinical Rating Scales using Gaussian Processes"
   }
 }
