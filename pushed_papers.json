@@ -7712,5 +7712,113 @@
       "2026-12-18"
     ],
     "title": "A Flexible Item Response Theory Framework for Analysis of Clinical Rating Scales using Gaussian Processes"
+  },
+  "2612.27832": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Laplace Approximation for Sparse Network Formation with Correlated Random Effects"
+  },
+  "2612.28124": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Markov Perturbed Utility Route Choice"
+  },
+  "2612.28523": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Higher-Order Deep Debiasing for Nonlinear Functionals of Regression"
+  },
+  "2612.28545": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications"
+  },
+  "2612.28562": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Post-Clustering Heterogeneity Pursuit in Panel Data: A Projection Approach"
+  },
+  "2612.28585": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Correlated Factor Loadings in Short Panels: A Nonparametric Mundlak Approach"
+  },
+  "2612.28905": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Variance estimation with multi-way clustering and many regressors"
+  },
+  "2612.29049": {
+    "categories": [
+      "math.OC",
+      "math.AP"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "Control of Hybrid Heat Dynamics on Metric Graphs with Localized Stochastic Perturbations"
+  },
+  "2612.29139": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy"
+  },
+  "2612.29377": {
+    "categories": [
+      "econ.EM",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-19"
+    ],
+    "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model"
   }
 }
