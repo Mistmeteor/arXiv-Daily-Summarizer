@@ -7713,6 +7713,18 @@
     ],
     "title": "A Flexible Item Response Theory Framework for Analysis of Clinical Rating Scales using Gaussian Processes"
   },
+  "2612.27788": {
+    "categories": [
+      "econ.EM",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Diagnosing Included Variable Bias from Mismeasured Confounders"
+  },
   "2612.27832": {
     "categories": [
       "econ.EM",
@@ -7723,6 +7735,16 @@
       "2026-12-19"
     ],
     "title": "Laplace Approximation for Sparse Network Formation with Correlated Random Effects"
+  },
+  "2612.27973": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Designing Encouragement Experiments under Partial Identification"
   },
   "2612.28124": {
     "categories": [
@@ -7766,6 +7788,16 @@
     ],
     "title": "Post-Clustering Heterogeneity Pursuit in Panel Data: A Projection Approach"
   },
+  "2612.28579": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Efficient Implementation of SDP Cuts in RLT-Based Global Optimization"
+  },
   "2612.28585": {
     "categories": [
       "econ.EM"
@@ -7786,6 +7818,26 @@
       "2026-12-19"
     ],
     "title": "Variance estimation with multi-way clustering and many regressors"
+  },
+  "2612.28940": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Optimization-Based Approaches to Disruptions and Deep Uncertainty in Energy Systems: A Systematic Literature Review"
+  },
+  "2612.28944": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "State of the Neuroimaging Multiverse"
   },
   "2612.29049": {
     "categories": [
@@ -7810,6 +7862,31 @@
     ],
     "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy"
   },
+  "2612.29194": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "When can repeated queries dominate a single query?"
+  },
+  "2612.29319": {
+    "categories": [
+      "stat.ML",
+      "cs.DS",
+      "cs.LG",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold"
+  },
   "2612.29377": {
     "categories": [
       "econ.EM",
@@ -7820,5 +7897,40 @@
       "2026-12-19"
     ],
     "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model"
+  },
+  "2612.29394": {
+    "categories": [
+      "stat.ME",
+      "stat.AP"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Reading the Court: A Nonparametric Framework for Testing and Localizing Differences in Shot Patterns"
+  },
+  "2612.29396": {
+    "categories": [
+      "math.ST",
+      "cs.IT"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Local statistical adaptation of the nonparametric maximum likelihood estimator in mixture models"
+  },
+  "2612.29405": {
+    "categories": [
+      "cs.AI",
+      "cs.DS",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-20"
+    ],
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion"
   }
 }
