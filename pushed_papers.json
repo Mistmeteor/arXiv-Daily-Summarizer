@@ -7396,7 +7396,8 @@
     ],
     "primary_category": "econ.EM",
     "push_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-22"
     ],
     "title": "Shelter choice behavior during travel under sustained threat"
   },
@@ -8010,5 +8011,103 @@
       "2026-12-20"
     ],
     "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion"
+  },
+  "2612.29981": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Designing Experimental Selection Correction with Multiple Secondary Outcomes"
+  },
+  "2612.30007": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Semiparametric Efficiency Bounds for Moment Restriction Models with Time Series Observations"
+  },
+  "2612.30286": {
+    "categories": [
+      "cs.CR",
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty"
+  },
+  "2612.30555": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Bias-Corrected Estimation and Inference in Dynamic Panel Threshold Models"
+  },
+  "2612.30728": {
+    "categories": [
+      "econ.EM",
+      "cs.GT",
+      "eess.SY",
+      "q-fin.PM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond"
+  },
+  "2612.31006": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "When Should We Cluster Standard Errors in Repeated-Measures Survey Experiments? Finite-Population Inference and Moderator-Free Treatment-Effect Heterogeneity"
+  },
+  "2612.31299": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences"
+  },
+  "2612.31714": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Mind the Understanding Gap: Use Theory when Asking Agentic LLMs to Extrapolate"
+  },
+  "2612.31923": {
+    "categories": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-22"
+    ],
+    "title": "Testing for Predictability in Functional Responses: An Application to the Pre-FOMC Drift"
   }
 }
