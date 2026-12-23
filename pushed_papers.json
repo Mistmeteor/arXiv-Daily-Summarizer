@@ -8109,5 +8109,115 @@
       "2026-12-22"
     ],
     "title": "Testing for Predictability in Functional Responses: An Application to the Pre-FOMC Drift"
+  },
+  "2612.33892": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "When Are Local Projection Weights Optimal?"
+  },
+  "2612.33906": {
+    "categories": [
+      "econ.EM",
+      "econ.TH"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Macroeconomics under Partially Identified Expectations"
+  },
+  "2612.33918": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.PR"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Optimal Variance Swaps"
+  },
+  "2612.33933": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference"
+  },
+  "2612.33966": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Simultaneous inference for high-dimensional factor models"
+  },
+  "2612.34049": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Triple Differences in Political Science: Effect Modification, Causal Moderation, and Negative Control"
+  },
+  "2612.35247": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Gaussian Quasi-Maximum Likelihood When the Mean and the Autocovariances Share Parameters"
+  },
+  "2612.35378": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Bottom-Up Mixed-Frequency Data Sampling (BUMIDAS)"
+  },
+  "2612.35511": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Denoised IPW: Efficient Covariate Adjustment for Rank-Weighted Average Treatment Effects in Randomized Experiments"
+  },
+  "2612.35512": {
+    "categories": [
+      "econ.EM",
+      "econ.TH",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-23"
+    ],
+    "title": "Quantile Mixture Models: Theory and Applications"
   }
 }
