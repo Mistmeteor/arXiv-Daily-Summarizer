@@ -8219,5 +8219,113 @@
       "2026-12-23"
     ],
     "title": "Quantile Mixture Models: Theory and Applications"
+  },
+  "2612.35819": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Quantifying Identifying Power on a Common Domain"
+  },
+  "2612.35935": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Bootstrap inference for interactive fixed effects models under heteroskedasticity and serial dependence"
+  },
+  "2612.36073": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Spectrally Residualized Shift-Share Instruments"
+  },
+  "2612.36136": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards"
+  },
+  "2612.36508": {
+    "categories": [
+      "math.OC",
+      "math-ph"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Efficient trajectory planning of a UR5e manipulator around a single spherical obstacle with help of geometric algebras"
+  },
+  "2612.36668": {
+    "categories": [
+      "stat.ME",
+      "stat.AP"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Bayesian variable selection in occupancy models: a general, automated and scalable framework"
+  },
+  "2612.36709": {
+    "categories": [
+      "math.OC",
+      "cs.LG",
+      "math.NA"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Function-Space Newton Methods for Neural-Network-Parametrized PDE-Constrained Optimization"
+  },
+  "2612.37494": {
+    "categories": [
+      "cs.GT",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "What Makes a Link Critical? Shapley and Banzhaf Values for Edge Centrality"
+  },
+  "2612.37594": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Nonparametric Test for the Equality of Conditional Distributions in Selection Models"
+  },
+  "2612.37746": {
+    "categories": [
+      "math.ST",
+      "math.FA"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-24"
+    ],
+    "title": "Sample rates for covariance estimation on the sphere"
   }
 }
