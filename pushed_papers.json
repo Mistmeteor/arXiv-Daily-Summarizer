@@ -8327,5 +8327,116 @@
       "2026-12-24"
     ],
     "title": "Sample rates for covariance estimation on the sphere"
+  },
+  "2612.38142": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Price Elasticities in Mixed Logit Demand Models"
+  },
+  "2612.38230": {
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks"
+  },
+  "2612.38350": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models"
+  },
+  "2612.38496": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Point Estimation for Sensitivity Families"
+  },
+  "2612.38682": {
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "econ.EM",
+      "math.ST",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Regret Lower Bounds for Best-of-Both-Worlds Bandits under Self-Bounding Constraints"
+  },
+  "2612.39123": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "An Efficient Integrated Residual Integrator for Direct Multiple Shooting in Optimal Control"
+  },
+  "2612.39251": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Weak Identification in Nonparametric Instrumental Variables Models"
+  },
+  "2612.39330": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Mobility indices for Markov processes with continuous state space"
+  },
+  "2612.39432": {
+    "categories": [
+      "math.NA",
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "Finite Difference Based Numerics-Informed Neural Networks for the Heat Equation"
+  },
+  "2612.39507": {
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-25"
+    ],
+    "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains"
   }
 }
