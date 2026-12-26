@@ -8438,5 +8438,119 @@
       "2026-12-25"
     ],
     "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains"
+  },
+  "2612.39980": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "AKM When Mobility May Be Endogenous"
+  },
+  "2612.40192": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Gradient descent updates for a projection-based test of regression specification"
+  },
+  "2612.40205": {
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.CO"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "On Nonlinear Eigenvalue Methods for Estimation and Identification-Robust Inference in Moment Restriction Models"
+  },
+  "2612.40219": {
+    "categories": [
+      "q-fin.ST",
+      "econ.EM",
+      "q-fin.MF"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices"
+  },
+  "2612.40461": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "stat.ME"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
+  },
+  "2612.40644": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Sequential ABCs to Estimate Nonlinear DSGEs"
+  },
+  "2612.41048": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Comparing effects in additive models with applications to electricity prices"
+  },
+  "2612.41248": {
+    "categories": [
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch"
+  },
+  "2612.41400": {
+    "categories": [
+      "cs.LG",
+      "math.OC",
+      "stat.ML"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Improved Analysis of Stein Variational Gradient Descent"
+  },
+  "2612.41404": {
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-26"
+    ],
+    "title": "Distance based feature selection for microRNA-cancer classification"
   }
 }
