@@ -8449,6 +8449,28 @@
     ],
     "title": "AKM When Mobility May Be Endogenous"
   },
+  "2612.40129": {
+    "categories": [
+      "cs.LG",
+      "math.ST",
+      "stat.ML"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "Minimax Optimal Regret for Bandits with Multiple Optimal Arms"
+  },
+  "2612.40164": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "A Predictive Sign-Aligned Frequency-Severity Model for Insurance Losses"
+  },
   "2612.40192": {
     "categories": [
       "stat.ME",
@@ -8459,6 +8481,17 @@
       "2026-12-26"
     ],
     "title": "Gradient descent updates for a projection-based test of regression specification"
+  },
+  "2612.40193": {
+    "categories": [
+      "stat.ME",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "A sharp crossing inequality for ordered p-values and the boundary FDR of the support line"
   },
   "2612.40205": {
     "categories": [
@@ -8496,6 +8529,28 @@
     ],
     "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
   },
+  "2612.40557": {
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models"
+  },
+  "2612.40609": {
+    "categories": [
+      "cs.ET",
+      "physics.soc-ph",
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "When does aligning journeys by bearing improve cross-city prediction of bus transfer locations?"
+  },
   "2612.40644": {
     "categories": [
       "econ.EM"
@@ -8505,6 +8560,16 @@
       "2026-12-26"
     ],
     "title": "Sequential ABCs to Estimate Nonlinear DSGEs"
+  },
+  "2612.40900": {
+    "categories": [
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "A Graph Based Two-Sample Test Using Martingales"
   },
   "2612.41048": {
     "categories": [
@@ -8518,6 +8583,28 @@
       "2026-12-26"
     ],
     "title": "Comparing effects in additive models with applications to electricity prices"
+  },
+  "2612.41104": {
+    "categories": [
+      "math.NA",
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "Cohomology-Aware Randomized Trial Spaces for Structure-Preserving PDE Approximation"
+  },
+  "2612.41142": {
+    "categories": [
+      "math.PR",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-27"
+    ],
+    "title": "A stable central limit theorem for the discrete approximation of occupation integrals with bounded-variation integrands"
   },
   "2612.41248": {
     "categories": [
