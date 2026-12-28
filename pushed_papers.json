@@ -8606,6 +8606,31 @@
     ],
     "title": "A stable central limit theorem for the discrete approximation of occupation integrals with bounded-variation integrands"
   },
+  "2612.41198": {
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-28"
+    ],
+    "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints"
+  },
+  "2612.41200": {
+    "categories": [
+      "stat.ME",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-28"
+    ],
+    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes"
+  },
   "2612.41248": {
     "categories": [
       "econ.EM",
