@@ -8529,6 +8529,16 @@
     ],
     "title": "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
   },
+  "2612.40555": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "SUMO-MP: An Open, Unified, and Extensible Framework for Max-Pressure Traffic Signal Control"
+  },
   "2612.40557": {
     "categories": [
       "stat.ME"
@@ -8664,5 +8674,103 @@
       "2026-12-26"
     ],
     "title": "Distance based feature selection for microRNA-cancer classification"
+  },
+  "2612.41554": {
+    "categories": [
+      "stat.ME",
+      "math.ST"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Efficient borrowing from external data under exchangeability of conditional functionals"
+  },
+  "2612.42052": {
+    "categories": [
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Efficient Bregman Proximal Calculus and its Applications"
+  },
+  "2612.42106": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Regression Discontinuity in Time"
+  },
+  "2612.42108": {
+    "categories": [
+      "cs.CE",
+      "math.NA",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Optimal Sensor Placement for Joint Estimation of Jet-Face and Side-Edge Heat-Transfer Coefficients in Jet Impingement Cooling"
+  },
+  "2612.42313": {
+    "categories": [
+      "cs.LG",
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Low-rank tensors for estimating multi-dimensional Markov models"
+  },
+  "2612.42330": {
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "The Do-No-Harm Contract: Towards Modular Updating in Machine Learning Pipelines"
+  },
+  "2612.42377": {
+    "categories": [
+      "cs.LG",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "math.ST",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "How Wrong Can the Standard Error of Cross-Validation Be? Sharp Bounds for Fitting, Choosing, and Testing on the Same Labels"
+  },
+  "2612.42420": {
+    "categories": [
+      "cs.LG",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles"
+  },
+  "2612.42488": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-29"
+    ],
+    "title": "IV Inference Robust to Weak Identification and Treatment Effect Heterogeneity"
   }
 }
