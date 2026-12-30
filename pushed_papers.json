@@ -8772,5 +8772,121 @@
       "2026-12-29"
     ],
     "title": "IV Inference Robust to Weak Identification and Treatment Effect Heterogeneity"
+  },
+  "2612.42648": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "LASSO for Predictive Regression: Evidence from the Chinese Stock Market"
+  },
+  "2612.43999": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Can location data explain logistics clusters? Spatial feedback, correlated shocks and graph neural networks"
+  },
+  "2612.44373": {
+    "categories": [
+      "math.ST",
+      "econ.EM",
+      "q-fin.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders"
+  },
+  "2612.44858": {
+    "categories": [
+      "math.ST",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Inference for sparse autoregressive conditional duration models with possibly infinite mean"
+  },
+  "2612.45041": {
+    "categories": [
+      "cs.AI",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "A Utility-Grounded Language Model for Mode Choice Across Heterogeneous Travel Surveys"
+  },
+  "2612.45246": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Minimax-Optimal Estimation and Debiased Inference for Sparse Neural Network Regression"
+  },
+  "2612.45254": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Synthetic Counterfactual Networks"
+  },
+  "2612.45531": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Matrix Mixed-Frequency Three-Pass Regression Filter: Estimation, Inference, and Nowcasting"
+  },
+  "2612.45560": {
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG",
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation"
+  },
+  "2612.45694": {
+    "categories": [
+      "cs.HC",
+      "cs.AI",
+      "cs.CY",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-30"
+    ],
+    "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale"
   }
 }
