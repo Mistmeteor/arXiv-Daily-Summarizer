@@ -8783,6 +8783,18 @@
     ],
     "title": "LASSO for Predictive Regression: Evidence from the Chinese Stock Market"
   },
+  "2612.42840": {
+    "categories": [
+      "econ.EM",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "PolicyPFN, a Pretrained Transformer for Estimating Policy Effects from Panel Data"
+  },
   "2612.43999": {
     "categories": [
       "econ.EM"
@@ -8888,5 +8900,100 @@
       "2026-12-30"
     ],
     "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale"
+  },
+  "2612.46276": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Identification and Estimation of Endogenous Link Effects under Partition Design"
+  },
+  "2612.46281": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Empirical Processes for Two-Way Clustered Panels with Serial Dependence: A Stochastic Dominance Application"
+  },
+  "2612.46357": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "End-cut Preference in Regression Trees and Change-Point Tests: Mechanism and Correction"
+  },
+  "2612.46374": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Complementarity in Program Take-Up: Marginal Treatment Effects in 2$\\times$2 Factorial Experiments with Noncompliance"
+  },
+  "2612.46447": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Dynamic Spatial Panel Structural Equation Models: Estimation, Forecasting, and Shock Propagation"
+  },
+  "2612.46652": {
+    "categories": [
+      "cs.LG",
+      "math.PR",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Clustering and trainability thresholds for deep stochastic transformers"
+  },
+  "2612.46761": {
+    "categories": [
+      "quant-ph",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "A Multiobjective Optimization Framework for Penalty Calibration in Quantum Annealing"
+  },
+  "2612.46890": {
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Minimax-Optimal Estimation and Online Inference for Varying-Coefficient Quantile Regression"
+  },
+  "2612.47131": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2026-12-31"
+    ],
+    "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach"
   }
 }
