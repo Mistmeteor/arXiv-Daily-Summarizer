@@ -8995,5 +8995,111 @@
       "2026-12-31"
     ],
     "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach"
+  },
+  "2612.47251": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "What do Temporal Fusion Transformers learn from a New Keynesian economy?"
+  },
+  "2612.47730": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.AP"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "How Much Should You Trust Your Power Analysis? The Pitfalls of Ignoring Sampling Uncertainty"
+  },
+  "2612.48214": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Iterated GMM estimation and inference for misspecified nonparametric estimating equations models"
+  },
+  "2612.48492": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing"
+  },
+  "2612.48573": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Adaptive Hypothesis Testing for Nonparametric Quantile IV Models with Many Endogenous Regressors"
+  },
+  "2612.48842": {
+    "categories": [
+      "q-fin.ST",
+      "econ.EM",
+      "q-fin.RM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026"
+  },
+  "2612.49268": {
+    "categories": [
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "An Adaptive Grouped-Heterogeneity Estimator for Cross-Sectional Data"
+  },
+  "2612.49313": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Heterogeneous Dynamics and Treatment Effects in Staggered Designs without Parallel Trends"
+  },
+  "2612.49622": {
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Designing Interleaving Experiments for Online Platforms"
+  },
+  "2612.49692": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-01"
+    ],
+    "title": "Regularized Demand Inversion with Sampling Zeros"
   }
 }
