@@ -9101,5 +9101,123 @@
       "2027-01-01"
     ],
     "title": "Regularized Demand Inversion with Sampling Zeros"
+  },
+  "2612.49820": {
+    "categories": [
+      "econ.EM",
+      "math.ST",
+      "stat.ML"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Online Learning with Semiparametric Stochastic Approximation"
+  },
+  "2612.50276": {
+    "categories": [
+      "cs.LG",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "What is the sparsest neural network that fits the data?"
+  },
+  "2612.50470": {
+    "categories": [
+      "q-fin.ST",
+      "econ.EM",
+      "math.PR",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Stability of Linear Models Under Temporal Aggregation"
+  },
+  "2612.50778": {
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "math.ST",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Adaptive Experimental Design for Efficient Treatment Effect Estimation with Automatic Neyman Error Minimization and Covariate Balancing via Riesz Regression"
+  },
+  "2612.50860": {
+    "categories": [
+      "econ.EM"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Proxy VARs with Cross-Shock Leakage"
+  },
+  "2612.50964": {
+    "categories": [
+      "econ.EM",
+      "stat.ME"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics"
+  },
+  "2612.50979": {
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "math.ST"
+    ],
+    "primary_category": "econ.EM",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series"
+  },
+  "2612.51164": {
+    "categories": [
+      "stat.ML",
+      "cs.CE",
+      "cs.LG"
+    ],
+    "primary_category": "stat.ML",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators"
+  },
+  "2612.51171": {
+    "categories": [
+      "math.ST",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Higher-Order Expansions and Bias Correction for Entropic Self-Transport"
+  },
+  "2612.51177": {
+    "categories": [
+      "q-fin.MF",
+      "econ.GN",
+      "math.OC"
+    ],
+    "primary_category": "math.OC",
+    "push_dates": [
+      "2027-01-02"
+    ],
+    "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model"
   }
 }
